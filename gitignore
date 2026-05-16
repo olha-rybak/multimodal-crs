@@ -1,0 +1,26 @@
+# Data
+*.npz
+*.csv
+*.tsv
+*.json
+data/
+
+# Embeddings (large files)
+*.npy
+embeddings/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
